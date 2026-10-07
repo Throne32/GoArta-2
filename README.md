@@ -170,6 +170,18 @@ The About section explains GoArta’s purpose and the footer provides navigation
 
 ![About and footer](./docs/screenshots/homepage-about-footer.png)
 
+#### Create account
+
+The public account screen lets a new member create an account with a name, email address, and password, or continue with Google when that provider is enabled. The screen also explains that member access unlocks saved journeys and organizer tools.
+
+![Create account](./docs/screenshots/auth-create-account.png)
+
+#### Sign in
+
+The public sign-in screen supports email/password access, optional Google sign-in, password recovery, and the return-to-event flow for a visitor who began requesting seats before signing in.
+
+![Sign in](./docs/screenshots/auth-sign-in.png)
+
 #### Event calendar
 
 The Events page lets visitors search the live public calendar and filter by cultural category. Only published upcoming events are shown.
