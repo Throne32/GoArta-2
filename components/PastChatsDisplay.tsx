@@ -47,6 +47,15 @@ const PastChatsDisplay: React.FC<PastChatsDisplayProps> = ({ onClose, onLoadConv
         const headers = await authenticatedHeaders();
         const response = await fetch('/api/conversations', { headers });
         
+        // Conversation history is optional for signed-out visitors. Supabase
+        // correctly returns 401 when there is no session, so show an empty
+        // history panel without treating that expected state as an error.
+        if (response.status === 401) {
+          setPastChats([]);
+          setLoading(false);
+          return;
+        }
+
         if (!response.ok) {
           throw new Error('Failed to fetch conversations');
         }
